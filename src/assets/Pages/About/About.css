@@ -1,0 +1,142 @@
+.about {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #111827;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+}
+
+.about-hero h2 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.about-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #4b5563;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-text h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.about-text p {
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.about-text ul {
+  padding-left: 20px;
+  color: #374151;
+}
+
+.about-text li {
+  margin-bottom: 8px;
+}
+
+.about-box {
+  height: 320px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #bfdbfe, #c7d2fe);
+}
+
+.stats {
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 32px;
+  border-radius: 16px;
+  background: #f9fafb;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card h4 {
+  font-size: 32px;
+  margin: 0;
+  color: #2563eb;
+}
+
+.stat-card p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 50px 16px;
+  }
+
+  .about-hero h2 {
+    font-size: 28px;
+  }
+
+  .about-hero p {
+    font-size: 15px;
+  }
+
+  .about-content {
+    margin: 40px auto;
+    padding: 0 16px;
+    grid-template-columns: 1fr; /* 2 ustun o‘rniga 1 ustun */
+    gap: 24px;
+  }
+
+  .about-text h3 {
+    font-size: 20px;
+  }
+
+  .about-text p {
+    font-size: 15px;
+  }
+
+  .about-text ul {
+    padding-left: 16px;
+  }
+
+  .about-box {
+    height: 220px; /* kichraytirildi */
+  }
+
+  .stats {
+    padding: 0 16px;
+    grid-template-columns: 1fr; /* 3 ta card pastma-past */
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .stat-card {
+    padding: 24px;
+  }
+
+  .stat-card h4 {
+    font-size: 24px;
+  }
+
+  .stat-card p {
+    font-size: 14px;
+  }
+}
